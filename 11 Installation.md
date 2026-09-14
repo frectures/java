@@ -106,15 +106,14 @@ void main() {
   - ...
 
 > **Übung:**
-> - Prüfe, ob IntelliJ IDEA bereits auf deinem Rechner installiert ist
->   - Falls nicht, installiere IntelliJ IDEA von https://www.jetbrains.com/idea/download
->   - Nach dem Download ⚠️ **NUR 1x KLICKEN** ⚠️ auf `ideaIC...` und Geduld haben, sonst öffnet sich der Installierer mehrfach
+> - Installiere IntelliJ IDEA Community Edition:
+>   - https://github.com/JetBrains/intellij-community/releases
+>   - links die neueste `idea/...`-Version auswählen
+>   - rechts `Assets` aufklappen
+>   - Datei abhängig von Betriebssystem und Architektur
+>   - Nach dem Download ⚠️ **NUR 1x KLICKEN** ⚠️ auf `idea-...` und Geduld haben, sonst öffnet sich der Installierer mehrfach
 > - Starte IntelliJ IDEA
->   - ⚠️ Früher oder später wird folgender Dialog aufploppen: ⚠️
->   - **Unlock next-level development with free AI!**
->   - Diesen Dialog rechts oben per `X` schließen, **nicht** rechts unten mit Let's Go bestätigen!
->   - Ihr wollt selber Java schreiben lernen und nicht einer KI dabei zuschauen
-> - Erster Start? **dann** Clone Repository, **sonst** Main Menu/File/New/Project from Version Control
+> - Erster Start? **dann** `Clone Repository`, **sonst** `Main Menu/File/New/Project from Version Control`
 >   - URL: https://github.com/frectures/java.git
 >   - Clone
 >   - dazu muss ggf. Git nachinstalliert werden
